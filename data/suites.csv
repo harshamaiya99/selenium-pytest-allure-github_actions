@@ -1,4 +1,4 @@
 "Status","Start Time","Stop Time","Duration in ms","Parent Suite","Suite","Sub Suite","Test Class","Test Method","Name","Description"
-"passed","Sat Dec 12 09:52:17 UTC 2026","Sat Dec 12 09:52:23 UTC 2026","5807","tests","test_suite","","","","test_login_and_form[data2]",""
-"passed","Sat Dec 12 09:52:07 UTC 2026","Sat Dec 12 09:52:11 UTC 2026","3736","tests","test_suite","","","","test_login_and_form[data0]",""
-"passed","Sat Dec 12 09:52:11 UTC 2026","Sat Dec 12 09:52:17 UTC 2026","5861","tests","test_suite","","","","test_login_and_form[data1]",""
+"passed","Fri Dec 18 22:19:48 UTC 2026","Fri Dec 18 22:19:54 UTC 2026","5980","tests","test_suite","","","","test_login_and_form[data1]",""
+"passed","Fri Dec 18 22:19:55 UTC 2026","Fri Dec 18 22:20:01 UTC 2026","5958","tests","test_suite","","","","test_login_and_form[data2]",""
+"passed","Fri Dec 18 22:19:41 UTC 2026","Fri Dec 18 22:19:48 UTC 2026","6656","tests","test_suite","","","","test_login_and_form[data0]",""
